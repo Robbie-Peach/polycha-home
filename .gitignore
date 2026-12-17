@@ -6,6 +6,7 @@
 /.vinext
 /out
 /tmp
+/planning
 
 # production
 /dist
